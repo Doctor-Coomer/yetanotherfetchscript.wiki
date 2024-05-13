@@ -1,7 +1,7 @@
 
-`arch  (distro ID from /etc/os-release here)`
-`(draw your ascii logo here, you can even use like \033[34m (this is blue) to change the color)`
-`:EOF (defines the end of the logo)`
+`arch  (distro ID from /etc/os-release here)`  
+`(draw your ascii logo here, you can even use like \033[34m (this is blue) to change the color)`  
+`:EOF (defines the end of the logo)`  
 
 Example from os.txt:
 
